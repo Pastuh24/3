@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EDF4F8" />
+      <stop offset="100%" stop-color="#DCE9F1" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="168" fill="url(#sea)" stroke="#94A3B8" stroke-width="6" />
+  <ellipse cx="256" cy="256" rx="88" ry="168" fill="none" stroke="#B6C8D6" stroke-width="4" />
+  <line x1="88" y1="256" x2="424" y2="256" stroke="#B6C8D6" stroke-width="4" />
+  <path d="M104 190 Q256 218 408 190" fill="none" stroke="#B6C8D6" stroke-width="4" />
+  <path d="M104 322 Q256 294 408 322" fill="none" stroke="#B6C8D6" stroke-width="4" />
+  <!-- Stylized continent contour -->
+  <path
+    d="M170 175 L220 154 L268 176 L246 214 L214 236 L168 220 Z"
+    fill="#FCFBF7"
+    stroke="#64748B"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <!-- Highlighted country contour -->
+  <path
+    d="M254 206 L318 190 L358 228 L338 282 L286 298 L244 260 Z"
+    fill="#E63946"
+    fill-opacity="0.28"
+    stroke="#E63946"
+    stroke-width="10"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M198 282 L252 292 L264 348 L218 368 L184 328 Z"
+    fill="#FCFBF7"
+    stroke="#64748B"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+</svg>
