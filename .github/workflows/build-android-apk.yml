@@ -33,11 +33,6 @@ jobs:
       - name: Install Android SDK components
         run: |
           sdkmanager "platforms;android-37"
-      
-      - name: Accept Android SDK licenses and install platform 37
-        run: |
-          yes | sdkmanager --licenses > /dev/null || true
-          sdkmanager "platforms;android-37"
 
       - name: Install npm dependencies
         run: npm ci
